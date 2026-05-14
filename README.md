@@ -63,25 +63,19 @@ I am also an open-source enthusiast and maintainer, deeply influenced by the col
 </p>
 <hr>
 
-### ✍🏻 My Latest Blog Posts:
+### 📈 My GitHub Stats:
 
-<!-- BLOG-POST-LIST:START -->
-- [How to monetize your video content using in-video ads with Video.js and VAST tags](https://lakshitha1629.medium.com/how-to-monetize-your-video-content-using-in-video-ads-with-video-js-and-vast-tags-7c1f18a1953e)
-- [How to create a simple API from a machine learning model in Python using Flask](https://lakshitha1629.medium.com/how-to-create-a-simple-api-from-a-machine-learning-model-in-python-using-flask-661e9d9c7633)
-- [How to create a reusable confirmation Modal component in Angular](https://lakshitha1629.medium.com/how-to-create-a-reusable-confirmation-modal-component-in-angular-a199fbc9cd05)
-- [How to create HTTP Error Response Handling component in Angular](https://lakshitha1629.medium.com/how-to-create-http-error-response-handling-component-in-angular-7b03b3de0dd9)
-- [Introduction to Oracle PL/SQL: A Step-by-Step Guide for Beginners](https://lakshitha1629.medium.com/introduction-to-oracle-pl-sql-a-step-by-step-guide-for-beginners-a205563cb973)
-- [Introduction to Oracle PL/SQL: A Step-by-Step Guide for Beginners 2](https://lakshitha1629.medium.com/introduction-to-oracle-pl-sql-a-step-by-step-guide-for-beginners-2-f814c4fbc04e)
-- [Mastering Oracle PL/SQL: Advanced Concepts and Techniques](https://lakshitha1629.medium.com/mastering-oracle-pl-sql-advanced-concepts-and-techniques-9d9d38c8649b)
-<!-- BLOG-POST-LIST:END -->
-<hr>
-
-### 📈 my github stats:
-
-<p  align="center"> 
-  <img src="https://github-readme-stats.vercel.app/api?username=lakshitha1629&show_icons=true&theme=gotham" alt="lakshitha1629" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshitha1629&layout=compact&theme=gotham" alt="lakshitha1629" />
-<p>
+<p align="center">
+  <img
+    height="180em"
+    src="https://streak-stats.demolab.com?user=lakshitha1629&theme=tokyonight&hide_border=true"
+  />
+</p>
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+
+---
+
+<p align="center">
+  <i>"Code. Learn. Build. Improve."</i>
+</p>
