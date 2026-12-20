@@ -29,6 +29,18 @@ I am also an open-source enthusiast and maintainer, deeply influenced by the col
 - 💬 ask me about anything, i am happy to help;
 <hr>
 
+### Data analysis
+
+**Montgomery County crime analysis**  
+I explored how recorded offences vary by day and district and tested daily forecasts against 2025 data.  
+[GitHub](https://github.com/lakshitha1629/Montgomery-Crime-Analysis) · [Hugging Face dataset](https://huggingface.co/datasets/lakshitha1629/Montgomery-Crime-Analysis)
+
+**Clinical data analysis**  
+I compared hospital outcomes across 9,105 patients in the SUPPORT2 study and evaluated a model for in-hospital mortality.  
+[GitHub](https://github.com/lakshitha1629/Clinical-Data-Analysis) · [Hugging Face dataset](https://huggingface.co/datasets/lakshitha1629/Clinical-Data-Analysis)
+
+<hr>
+
 ### 🛠️ Languages and Tools:
 
 <p align="left">
